@@ -1,6 +1,6 @@
 \documentclass[11pt]{article}
 \usepackage[a4paper,margin=2.2cm,top=1.9cm,bottom=2cm]{geometry}
-\usepackage{amsmath,amssymb,amsthm,url}
+\usepackage{amsmath,amssymb,amsthm}\usepackage[hyphens]{url}
 \newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
 \theoremstyle{remark}\newtheorem*{remark}{Remark}
 \newcommand{\tr}{\operatorname{tr}}\newcommand{\Hess}{\operatorname{Hess}}\newcommand{\Ric}{\operatorname{Ric}}\newcommand{\Lap}{\Delta}
@@ -149,7 +149,9 @@ Equation \eqref{five} is the central step. On a tube the equation \eqref{eq} deg
 \begin{equation}\label{six} A_b+A(\Sigma_c^w)+\int_{\Sigma_c^w}\sqrt{\mathcal J}\,dA_c\ \le\ \frac{12\pi}\Lambda .\end{equation}\end{proposition}
 \begin{proof} Let $u=f|_{\Sigma_b}$, so $u(x)=\max_y(w(y)-d(x,y))$. It is Lipschitz. Let $u$ be differentiable at $x$. If the maximum is attained at $y$ along the ray $\gamma$, then $w(y)-D_\gamma(\cdot,y)\le u$ with equality at $x$, so the momentum of $\gamma$ at $x$ is $du(x)$. This fixes $\gamma$ and $y$. The past null geodesics orthogonal to $\{\st=w\}$ define a smooth map from an open subset of $\Sigma_c$ to $\Sigma_b$. If $x$ is a focal point along $\gamma$, it is a critical value of this map. By Sard's theorem almost every $x\in\Sigma_b$ therefore has exactly one maximising ray, and it is not focal at $x$. The set $U$ of these $x$ is open. Let $x\in U$ with the ray $\gamma$. For a point $z$ inside $\gamma$ the maximum $f(z)$ is attained only along $\gamma$: with a second ray one obtains a path from $x$ with a corner at $z$, and a larger value than $u(x)$ after shortening. There is also no focal point inside $\gamma$. So $\cN$ is smooth near the closed ray, and the end $y$ of $\gamma$ lies in $\Sigma_c^w$. The ray is determined by $y$. Hence $x\mapsto y$ is a diffeomorphism from $U$ onto an open subset of $\Sigma_c^w$, and $\int_{\Sigma_c^w}\mathcal J\,dA_c\ge A_b$.
 
-Exhaust $\Sigma_c^w$ up to a null set by disjoint discs with full tubes and apply \eqref{tube}: $\Lambda\int_{\Sigma_c^w}\int_0^1\frac{a(s,y)}{a(1,y)}\,ds\,dA_c\le4\pi$. By the Raychaudhuri equation $\rho=a^{1/2}$ satisfies
+Exhaust $\Sigma_c^w$ up to a null set by disjoint discs with full tubes and apply \eqref{tube}:
+\[ \Lambda\int_{\Sigma_c^w}\int_0^1\frac{a(s,y)}{a(1,y)}\,ds\,dA_c\ \le\ 4\pi .\]
+By the Raychaudhuri equation $\rho=a^{1/2}$ satisfies
 \begin{equation}\label{ray} \partial_s^2\rho=-\tfrac12\rho\,\bigl(|\mathrm{shear}_k|^2+8\pi T(k,k)\bigr)\ \le\ 0 ,\end{equation}
 and it is positive on $[0,1]$. So $\rho(s)\ge(1-s)\rho(0)+s\rho(1)$ and $\int_0^1a\,ds\ge\frac13\bigl(a(0)+a(1)+\sqrt{a(0)a(1)}\bigr)$. With $a(0)/a(1)=\mathcal J$ this is \eqref{six}.\end{proof}
 
