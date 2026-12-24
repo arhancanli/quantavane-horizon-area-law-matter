@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this result or the programs, please cite it as below."
+title: "The areas of the black hole and cosmological horizons of static spacetimes with matter"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-horizon-area-law-matter"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "The areas of the black hole and cosmological horizons of static spacetimes with matter"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-horizon-area-law-matter"
