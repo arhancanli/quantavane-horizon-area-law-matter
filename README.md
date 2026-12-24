@@ -1,6 +1,6 @@
 # The areas of the black hole and cosmological horizons of static spacetimes with matter
 
-**Arhan Canli** (Quantavane). Preprint, version 1.0, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 ## The result
 Consider a static region between a black hole horizon of area A_b and a cosmological horizon of area A_c, with cosmological constant Λ > 0 (units G = c = 1).
@@ -23,6 +23,7 @@ The region is S² × [0,1], both horizons are nondegenerate, and the metric is s
 
 ## What was known
 - K. Maeda, T. Koike, M. Narita, A. Ishibashi ([arXiv:gr-qc/9712029](https://arxiv.org/abs/gr-qc/9712029), Theorem 2) derived (A) in 1997, without equilibrium, with the dominant energy condition and the hypothesis that the null hypersurfaces between the horizons carry a suitable foliation. For static states this hypothesis is removed here.
+- G. W. Gibbons ([arXiv:hep-th/9809167](https://arxiv.org/abs/hep-th/9809167), (44)) obtained (A) in 1998 for time symmetric slices, a static one for example, if an inverse mean curvature flow runs from one horizon to the other. Its existence is assumed there; without it (A) can fail for time symmetric slices that are not static. Version 1.0 did not cite this work.
 - The integral identity on null hypersurfaces: P. T. Chruściel, T.-T. Paetz ([arXiv:1401.3789](https://arxiv.org/abs/1401.3789), (40)), with Λ P. T. Chruściel, L. Ifsits ([arXiv:1603.07018](https://arxiv.org/abs/1603.07018), (5.34)); from a horizon J. Tafel ([arXiv:1505.07775](https://arxiv.org/abs/1505.07775)). Between two finite sections of a null hypersurface, for Λ ≤ 0: G. Alexandre ([Zenodo, December 2026](https://doi.org/10.5281/zenodo.25484739)).
 - The level set method: D. Stern ([arXiv:1908.09754](https://arxiv.org/abs/1908.09754)); S. Hirsch, D. Kazaras, M. Khuri ([arXiv:2002.01534](https://arxiv.org/abs/2002.01534)). Proposition 3 of the paper is their Proposition 3.2 with the cosmological constant added. For the average area of level sets on closed manifolds with positive scalar curvature see S. Hirsch, D. Kazaras, M. Khuri, Y. Zhang ([arXiv:2209.12857](https://arxiv.org/abs/2209.12857)). Added here: its use between two horizons, the limit to a null hypersurface, and the choice of this hypersurface by transport of the area.
 - With the null energy condition and a nonnegative energy density on horizons, other statements: [area bounds](https://github.com/arhancanli/quantavane-horizon-area-bound) and [the inequality near the Schwarzschild-de Sitter and Nariai solutions](https://github.com/arhancanli/quantavane-static-horizon-area-law).
